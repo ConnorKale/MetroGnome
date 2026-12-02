@@ -88,19 +88,24 @@ struct TabBarController: View {
                     Label("Main", systemImage: "play.circle")
                 }
             
-            PlaylistTab()
+            SongsTab()
                 .tabItem {
-                    Label("Playlist", systemImage: "apple.classical.pages.fill")
+                    Label("Songs", systemImage: "apple.classical.pages.fill")
                 }
             
-            DescriptionTab()
+            PlaylistsTab()
                 .tabItem {
-                    Label("Description", systemImage: "nologoyet")
+                    Label("Playlists (defunct)", systemImage: "")
                 }
-            
+
             SettingsTab(needToResetGPS: $needToResetGPS)
                 .tabItem {
                     Label("Settings", systemImage: "gear")
+                }
+
+            DescriptionTab()
+                .tabItem {
+                    Label("Description", systemImage: "nologoyet")
                 }
             
             FunAccelerometerTone(tonePlayer: $tonePlayer, motionManager: motionManager)

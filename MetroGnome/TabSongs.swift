@@ -7,7 +7,7 @@
 
 import SwiftUI
 
-struct PlaylistTab: View {
+struct SongsTab: View {
     
     @State private var songs: [Song] = []
     
